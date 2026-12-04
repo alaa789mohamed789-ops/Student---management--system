@@ -1,0 +1,86 @@
+    /*General Style*/
+    body {
+        background-color: #bb50ec;
+        font-family: Arial, sans-serif;
+        color: #51465C;
+    }
+    /*Main Container*/
+    .main-container {
+        max-width: 850px;
+        margin: 40px auto;
+    }
+    /*Main Heading*/
+    h1 {
+        color: #59436F;
+        font-weight: bold;
+    }
+    /* Cards*/
+    .card {
+        background-color: #FFFFFF;
+        border: none;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    }
+    /* Section Titles*/
+    .section-title {
+        color: #9275AD;
+        font-weight: bold;
+    }
+    /*Form Labels */
+    .form-label {
+        color: #59436F;
+     font-weight: bold;
+    }
+    /* Input Fields*/
+    .form-control {
+        border-radius: 8px;
+        padding: 10px;
+        border: 1px solid #D8CBE3;
+    }
+    .form-control:focus {
+        border-color: #9275AD;
+        box-shadow: 0 0 5px rgba(146, 117, 173, 0.3);
+    }
+    /* Add Student Button*/
+    .btn-primary {
+        background-color: #9275AD;
+
+        border-color: #9275AD;
+
+    }
+    .btn-primary:hover {
+        background-color: #59436F;
+      border-color: #59436F;
+    }
+    /*Mercy Committee Button*/
+
+    .btn-warning {
+        background-color: #D4A45D;
+
+        border-color: #D4A45D;
+
+        color: white;
+
+    }
+    .btn-warning:hover {
+
+        background-color: #B98B4B;
+
+        color: white;
+
+    }
+    /*Error Message*/
+    .error-message {
+        color: #C97883;
+        font-weight: bold;
+    }
+    /*Students List*/   
+    .list-group-item {
+        padding: 12px;
+        color: #51465C;
+        border-color: #E8DDF2;
+    }
+    /* Final Report */
+    #finalReport {
+        line-height: 1.8;
+    }
